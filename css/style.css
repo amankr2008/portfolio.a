@@ -1,0 +1,303 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0f172a;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#4285F4;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+}
+
+.hero span{
+color:#4285F4;
+}
+
+#typing{
+margin-top:15px;
+color:#60a5fa;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#4285F4;
+border-radius:40px;
+text-decoration:none;
+color:white;
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+font-size:2.5rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.contact-form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+}
+
+.contact-form button{
+padding:15px;
+background:#4285F4;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.light-theme{
+background:#ffffff;
+color:#111827;
+}
+
+.light-theme header{
+background:#ffffff;
+}
+
+.light-theme nav a{
+color:#111827;
+}
+
+.light-theme .card{
+background:#f3f4f6;
+color:#111827;
+}
+
+.light-theme .contact-form input,
+.light-theme .contact-form textarea{
+background:#ffffff;
+border:1px solid #d1d5db;
+}
+
+.theme-btn{
+padding:10px 20px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+background:#4285F4;
+color:white;
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#0f172a;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:99999;
+}
+
+.spinner{
+width:60px;
+height:60px;
+border:5px solid #334155;
+border-top:5px solid #4285F4;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+100%{
+transform:rotate(360deg);
+}
+}
+.card{
+opacity:0;
+transform:translateY(50px);
+transition:all .6s ease;
+}
+
+.music-player{
+position:fixed;
+right:20px;
+bottom:20px;
+display:flex;
+align-items:center;
+gap:10px;
+padding:12px 18px;
+background:#111827;
+border-radius:50px;
+z-index:9999;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.music-control{
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#4285F4;
+color:white;
+font-size:22px;
+cursor:pointer;
+}
+
+.whatsapp-btn{
+position:fixed;
+left:20px;
+bottom:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+text-decoration:none;
+color:white;
+z-index:9999;
+}
+
+.project-card{
+transition:0.4s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-btn{
+display:inline-block;
+margin-top:10px;
+margin-right:8px;
+padding:10px 18px;
+border-radius:30px;
+text-decoration:none;
+background:#4285F4;
+color:white;
+font-size:14px;
+}
+
+.hero-image{
+display:flex;
+justify-content:center;
+margin-top:50px;
+margin-bottom:50px;
+}
+
+.hero-image img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #4285F4;
+box-shadow:0 0 30px rgba(66,133,244,.6);
+
+
+position:relative;
+top:50px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+100%{
+transform:translateY(0);
+}
+}
+
+.glow-name span{
+color:#4285F4;
+animation:glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:
+0 0 10px #4285F4,
+0 0 20px #4285F4,
+0 0 30px #4285F4;
+}
+
+to{
+text-shadow:
+0 0 20px #00e5ff,
+0 0 40px #00e5ff,
+0 0 60px #00e5ff;
+}
+}
